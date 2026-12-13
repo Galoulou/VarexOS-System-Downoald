@@ -4,145 +4,321 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7ff">
+  <meta name="description" content="VarexOS : découvrez une nouvelle expérience numérique dans l'univers Varex.">
   <title>VarexOS — Site officiel</title>
-  <meta name="description" content="Découvrez VarexOS, votre nouvel univers numérique.">
+
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      background: #f5f7fc;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7ff;
       color: #17213a;
     }
+
     header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      width: 100%;
       padding: 22px 8%;
-      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255,255,255,0.9);
+      border-bottom: 1px solid #e8ecf5;
     }
-    .logo { font-size: 25px; font-weight: 800; color: #246bff; }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 900;
+      color: #2868f5;
+      letter-spacing: -1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
     nav a {
-      color: #39445c;
       text-decoration: none;
-      margin-left: 25px;
+      color: #526078;
       font-weight: 600;
+      font-size: 14px;
     }
+
+    nav a:hover {
+      color: #2868f5;
+    }
+
     .hero {
-      min-height: 75vh;
+      min-height: 690px;
+      padding: 100px 20px;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       text-align: center;
-      padding: 60px 20px;
+      background:
+        radial-gradient(circle at 50% 30%, #dce8ff 0%, transparent 45%),
+        #f5f7ff;
     }
+
     .tag {
-      color: #246bff;
-      background: #e6efff;
-      padding: 9px 16px;
+      display: inline-block;
+      padding: 10px 18px;
       border-radius: 30px;
+      background: #e3ecff;
+      color: #2868f5;
+      font-size: 13px;
       font-weight: bold;
-      margin-bottom: 25px;
+      margin-bottom: 28px;
     }
-    h1 { font-size: clamp(42px, 7vw, 76px); margin-bottom: 20px; }
-    h1 span { color: #246bff; }
+
+    h1 {
+      font-size: clamp(45px, 8vw, 82px);
+      letter-spacing: -4px;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: #2868f5;
+    }
+
     .description {
-      max-width: 600px;
-      color: #68738a;
+      max-width: 620px;
+      color: #69758d;
       font-size: 19px;
-      line-height: 1.6;
+      line-height: 1.7;
       margin-bottom: 35px;
     }
+
     .download {
       display: inline-block;
-      background: #246bff;
+      padding: 18px 34px;
+      background: #2868f5;
       color: white;
       text-decoration: none;
-      padding: 17px 32px;
-      border-radius: 13px;
-      font-size: 17px;
       font-weight: bold;
-      box-shadow: 0 8px 25px #246bff40;
-      transition: .2s;
+      font-size: 17px;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(40,104,245,0.25);
+      transition: 0.2s;
     }
-    .download:hover { background: #1255df; transform: translateY(-3px); }
-    .note { margin-top: 16px; color: #8992a5; font-size: 13px; }
+
+    .download:hover {
+      background: #1554dc;
+      transform: translateY(-3px);
+      box-shadow: 0 14px 35px rgba(40,104,245,0.32);
+    }
+
+    .download:active {
+      transform: scale(0.97);
+    }
+
+    .version {
+      margin-top: 17px;
+      font-size: 13px;
+      color: #929bb0;
+    }
+
     .features {
-      padding: 65px 8%;
+      padding: 90px 8%;
       background: white;
       text-align: center;
     }
-    .features h2 { font-size: 32px; margin-bottom: 35px; }
+
+    .features h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .features-intro {
+      color: #7a8499;
+      margin-bottom: 45px;
+      line-height: 1.6;
+    }
+
     .cards {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      max-width: 1100px;
+      margin: auto;
     }
+
     .card {
-      background: #f5f7fc;
-      padding: 30px;
-      border-radius: 18px;
+      background: #f5f7ff;
+      padding: 32px 26px;
+      border-radius: 20px;
       text-align: left;
+      border: 1px solid #e9edf7;
+      transition: 0.2s;
     }
-    .card h3 { margin-bottom: 12px; color: #246bff; }
-    .card p { color: #68738a; line-height: 1.5; }
-    footer {
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(30,50,90,0.07);
+    }
+
+    .card .emoji {
+      font-size: 30px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+      color: #2868f5;
+    }
+
+    .card p {
+      color: #748097;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .bottom {
+      padding: 85px 20px;
       text-align: center;
-      padding: 25px;
-      color: #8992a5;
+      background: #edf2ff;
+    }
+
+    .bottom h2 {
+      font-size: 34px;
+      margin-bottom: 18px;
+    }
+
+    .bottom p {
+      color: #748097;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    footer {
+      padding: 28px 15px;
+      text-align: center;
+      background: white;
+      color: #929bb0;
       font-size: 13px;
     }
-    @media(max-width:600px) {
-      header { padding: 18px 5%; }
-      nav a { margin-left: 10px; font-size: 13px; }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 18px 5%;
+      }
+
+      nav {
+        gap: 13px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      h1 {
+        letter-spacing: -2px;
+      }
+
+      .hero {
+        min-height: 600px;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <header>
-    <div class="logo">VarexOS</div>
+    <div class="logo">VarexOS.</div>
+
     <nav>
       <a href="#accueil">Accueil</a>
       <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#telecharger">Télécharger</a>
     </nav>
   </header>
 
   <main>
+
     <section class="hero" id="accueil">
-      <div class="tag">✦ L'univers Varex</div>
-      <h1>Bienvenue sur <span>VarexOS.</span></h1>
+      <div class="tag">✦ BIENVENUE DANS L'UNIVERS VAREX</div>
+
+      <h1>Découvrez <span>VarexOS.</span></h1>
+
       <p class="description">
-        Découvrez une nouvelle expérience numérique.
-        Un univers moderne, simple et pensé pour vous.
+        Une nouvelle expérience numérique.
+        Un univers moderne, simple et imaginé pour vous.
+        Bienvenue dans VarexOS.
       </p>
 
-      <a class="download"
-         href="https://raw.githubusercontent.com/Galoulou/VarexOS-System-Download/main/VarexOS.apk"
-         download="VarexOS.apk">
+      <a class="download" href="./VarexOS.apk" download="VarexOS.apk">
         ↓ Télécharger VarexOS
       </a>
 
-      <p class="note">Version Android · Fichier APK</p>
+      <div class="version">
+        Application Android · Format APK
+      </div>
     </section>
 
     <section class="features" id="fonctionnalites">
-      <h2>Découvrez VarexOS</h2>
+      <h2>Un univers à découvrir.</h2>
+
+      <p class="features-intro">
+        Découvrez ce qui rend l'expérience VarexOS unique.
+      </p>
+
       <div class="cards">
+
         <div class="card">
-          <h3>✦ Un design moderne</h3>
-          <p>Une interface claire et agréable à utiliser.</p>
+          <div class="emoji">🎨</div>
+          <h3>Un design moderne</h3>
+          <p>
+            Une interface claire et agréable,
+            pensée pour rendre chaque utilisation simple.
+          </p>
         </div>
+
         <div class="card">
-          <h3>⚡ Une expérience simple</h3>
-          <p>Retrouvez vos fonctionnalités dans un seul univers.</p>
+          <div class="emoji">⚡</div>
+          <h3>Une expérience simple</h3>
+          <p>
+            Retrouvez vos fonctionnalités dans
+            un environnement facile à prendre en main.
+          </p>
         </div>
+
         <div class="card">
-          <h3>💙 L'univers Varex</h3>
-          <p>Un projet indépendant qui évolue avec vous.</p>
+          <div class="emoji">💙</div>
+          <h3>L'univers Varex</h3>
+          <p>
+            Un projet indépendant qui évolue
+            et s'améliore au fil du temps.
+          </p>
         </div>
+
       </div>
     </section>
+
+    <section class="bottom" id="telecharger">
+      <h2>Prêt à découvrir VarexOS ?</h2>
+
+      <p>
+        Télécharge l'application et découvre l'univers Varex.
+      </p>
+
+      <a class="download" href="./VarexOS.apk" download="VarexOS.apk">
+        ↓ Télécharger maintenant
+      </a>
+    </section>
+
   </main>
 
   <footer>

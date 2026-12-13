@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="VarexOS — découvrez et téléchargez l'interface Android signée Varex.">
+  <title>VarexOS — Site officiel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="VarexOS accueil">
+      <span class="brand-symbol">V</span>
+      <span>Varex<span class="brand-muted">OS</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#about">À propos</a>
+      <a href="#features">Fonctionnalités</a>
+      <a href="#download" class="nav-cta">Télécharger <span>↗</span></a>
+    </nav>
+    <button class="menu-button" id="menuButton" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> UN PROJET SIGNÉ VAREX</div>
+        <h1>Votre univers.<br><span>Vos applications.</span><br>Votre VarexOS.</h1>
+        <p class="hero-description">
+          Découvrez une interface Android au style moderne et épuré.
+          VarexOS rassemble vos outils dans un espace imaginé pour être simple à utiliser.
+        </p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#download">
+            <span class="button-icon">↓</span> Télécharger VarexOS
+          </a>
+          <a class="button button-secondary" href="#about">Découvrir <span>→</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="meta-dot"></i> Android</span>
+          <span>Fichier APK</span>
+          <span>Projet indépendant</span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Illustration de l'interface VarexOS">
+        <div class="art-glow"></div>
+        <div class="phone">
+          <div class="phone-status"><span>9:41</span><span>● ● ▰</span></div>
+          <div class="phone-heading">
+            <span class="phone-kicker">BIENVENUE SUR</span>
+            <strong>VarexOS<span>.</span></strong>
+            <small>Tout commence ici.</small>
+          </div>
+          <div class="fake-search"><span>⌕</span> Rechercher</div>
+          <div class="app-icons">
+            <div class="app-item"><span class="app-icon icon-blue">V</span><small>Varex</small></div>
+            <div class="app-item"><span class="app-icon icon-red">▶</span><small>Vidéo</small></div>
+            <div class="app-item"><span class="app-icon icon-purple">♫</span><small>Musique</small></div>
+            <div class="app-item"><span class="app-icon icon-green">▧</span><small>Galerie</small></div>
+          </div>
+          <div class="phone-widget">
+            <div><small>VOTRE ESPACE</small><b>Simple. Clair. Varex.</b></div>
+            <span class="widget-star">✦</span>
+          </div>
+          <div class="phone-dock"><span>⌂</span><span>▦</span><span>◎</span><span>⚙</span></div>
+        </div>
+        <div class="floating-chip"><span>✦</span> Un nouvel espace à découvrir</div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-label">01 / À PROPOS</div>
+      <div class="about-grid">
+        <h2>Un projet indépendant,<br><span>imaginé avec ambition.</span></h2>
+        <p>VarexOS est un projet expérimental qui explore une autre façon de présenter une interface Android. L'objectif : proposer une expérience visuelle cohérente, accessible et agréable.</p>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-label">02 / L'EXPÉRIENCE</div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-number">01</div><div class="feature-icon">✧</div>
+          <h3>Un design épuré</h3><p>Une interface claire, avec une présentation simple et moderne.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-number">02</div><div class="feature-icon">▦</div>
+          <h3>Un espace organisé</h3><p>Retrouvez les différentes fonctions de votre interface au même endroit.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-number">03</div><div class="feature-icon">↗</div>
+          <h3>Un projet qui évolue</h3><p>VarexOS est amené à évoluer au fil des versions et des améliorations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="download-decoration">V</div>
+      <div class="download-content">
+        <div class="section-label light-label">03 / TÉLÉCHARGEMENT</div>
+        <h2>Prêt à découvrir<br>VarexOS ?</h2>
+        <p>Téléchargez le fichier APK depuis la publication officielle du projet.</p>
+        <a class="button download-button" href="https://github.com/Galoulou/VarexOS-Android/releases/latest/download/VarexOS.apk" target="_blank" rel="noopener">
+          <span class="button-icon">↓</span> Télécharger l'APK
+        </a>
+        <small class="download-hint">Le téléchargement s'ouvrira depuis GitHub.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-symbol">V</span><span>Varex<span class="brand-muted">OS</span></span></a>
+    <p>Un projet indépendant signé Varex.</p>
+    <span class="copyright">© <span id="year"></span> VarexOS</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
